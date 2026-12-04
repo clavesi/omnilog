@@ -1,12 +1,12 @@
 import { error, fail, redirect } from "@sveltejs/kit";
 import { eq } from "drizzle-orm";
-import { requireUser } from "$lib/server/auth";
-import { db } from "$lib/server/db";
-import { logs } from "$lib/server/db/schema";
-import { parseLogFormData } from "$lib/server/log-form";
-import { requireItemBySlug, requireLogForItem, requireOwnedLogForItemAction } from "$lib/server/log-routes";
-import { recomputeAggregate } from "$lib/server/media-aggregate";
-import { getLogTagsInput, getTagSuggestions, setLogTags } from "$lib/server/tags";
+import { requireUser } from "#lib/server/auth.ts";
+import { db } from "#lib/server/db/index.ts";
+import { logs } from "#lib/server/db/schema.ts";
+import { parseLogFormData } from "#lib/server/log-form.ts";
+import { requireItemBySlug, requireLogForItem, requireOwnedLogForItemAction } from "#lib/server/log-routes.ts";
+import { recomputeAggregate } from "#lib/server/media-aggregate.ts";
+import { getLogTagsInput, getTagSuggestions, setLogTags } from "#lib/server/tags.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

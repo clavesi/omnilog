@@ -1,5 +1,5 @@
 import { and, count, desc, eq, or, type SQL } from "drizzle-orm";
-import type { LogCardData } from "$lib/types/log";
+import type { LogCardData } from "#lib/types/log.ts";
 import { getCommentCounts } from "./comments";
 import { db } from "./db";
 import { logs, mediaParts, users } from "./db/schema";

@@ -1,4 +1,4 @@
-import type { CommentPolicy } from "$lib/comment-policy";
+import type { CommentPolicy } from "#lib/comment-policy.ts";
 
 /**
  * Shape passed to LogCard after a loader resolves media context.

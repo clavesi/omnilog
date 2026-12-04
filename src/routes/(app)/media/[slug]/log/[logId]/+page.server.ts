@@ -1,14 +1,14 @@
 import { error, fail } from "@sveltejs/kit";
 import { eq } from "drizzle-orm";
-import { isCommentPolicy } from "$lib/comment-policy";
-import { requireUser } from "$lib/server/auth";
-import { addComment, canComment, deleteComment, editComment, getCommentThread } from "$lib/server/comments";
-import { db } from "$lib/server/db";
-import { logs, users } from "$lib/server/db/schema";
-import { getFollowStatus } from "$lib/server/follows";
-import { queryLogsWithMedia } from "$lib/server/logs";
-import { createNotification } from "$lib/server/notifications";
-import { getReactions, toggleReaction } from "$lib/server/reactions";
+import { isCommentPolicy } from "#lib/comment-policy.ts";
+import { requireUser } from "#lib/server/auth.ts";
+import { addComment, canComment, deleteComment, editComment, getCommentThread } from "#lib/server/comments.ts";
+import { db } from "#lib/server/db/index.ts";
+import { logs, users } from "#lib/server/db/schema.ts";
+import { getFollowStatus } from "#lib/server/follows.ts";
+import { queryLogsWithMedia } from "#lib/server/logs.ts";
+import { createNotification } from "#lib/server/notifications.ts";
+import { getReactions, toggleReaction } from "#lib/server/reactions.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 /**

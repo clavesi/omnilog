@@ -1,17 +1,17 @@
 import { json } from "@sveltejs/kit";
-import { searchGames } from "$lib/server/igdb";
-import { searchAlbums } from "$lib/server/musicbrainz";
-import { searchBooks } from "$lib/server/openlibrary";
-import { searchAnime, searchManga } from "$lib/server/tenrai";
-import { searchMoviesAndTv, searchMoviesOnly, searchTvOnly } from "$lib/server/tmdb";
-import { upstreamMessageOf } from "$lib/server/upstream-error";
+import { searchGames } from "#lib/server/igdb.ts";
+import { searchAlbums } from "#lib/server/musicbrainz.ts";
+import { searchBooks } from "#lib/server/openlibrary.ts";
+import { searchAnime, searchManga } from "#lib/server/tenrai.ts";
+import { searchMoviesAndTv, searchMoviesOnly, searchTvOnly } from "#lib/server/tmdb.ts";
+import { upstreamMessageOf } from "#lib/server/upstream-error.ts";
 import {
 	type MusicPrimaryType,
 	type SearchHit,
 	type SearchType,
 	VALID_MUSIC_PRIMARY_TYPES,
 	VALID_SEARCH_TYPES,
-} from "$lib/types/search";
+} from "#lib/types/search.ts";
 import type { RequestHandler } from "./$types";
 
 function isSearchType(v: string | null): v is SearchType {

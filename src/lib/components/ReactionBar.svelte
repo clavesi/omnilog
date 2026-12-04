@@ -1,6 +1,6 @@
 <script lang="ts">
+import { REACTIONS, reactionLabel } from "#lib/reactions.ts";
 import { enhance } from "$app/forms";
-import { REACTIONS, reactionLabel } from "$lib/reactions";
 
 type Summary = { emoji: string; count: number; reacted: boolean };
 

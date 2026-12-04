@@ -1,6 +1,6 @@
 <script lang="ts">
-import LogForm from "$lib/components/LogForm.svelte";
-import LogPageHeader from "$lib/components/LogPageHeader.svelte";
+import LogForm from "#lib/components/LogForm.svelte";
+import LogPageHeader from "#lib/components/LogPageHeader.svelte";
 
 let { data, form } = $props();
 </script>

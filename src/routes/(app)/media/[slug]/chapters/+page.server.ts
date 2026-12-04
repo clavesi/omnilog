@@ -1,4 +1,4 @@
-import { requireItemBySlugOfType } from "$lib/server/log-routes";
+import { requireItemBySlugOfType } from "#lib/server/log-routes.ts";
 import type { PageServerLoad } from "./$types";
 
 // Chapter-level tracking for manga is intentionally not supported

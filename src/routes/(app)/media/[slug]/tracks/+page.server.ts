@@ -1,5 +1,5 @@
-import { getUserLogIdsForParts, requireExternalId, requireItemBySlugOfType } from "$lib/server/log-routes";
-import { importAlbumTracks } from "$lib/server/musicbrainz";
+import { getUserLogIdsForParts, requireExternalId, requireItemBySlugOfType } from "#lib/server/log-routes.ts";
+import { importAlbumTracks } from "#lib/server/musicbrainz.ts";
 import type { PageServerLoad } from "./$types";
 
 function formatDuration(ms: number | null): string | null {

@@ -1,5 +1,5 @@
 <script lang="ts">
-import { getMediaTypeColor, mediaTypeLabel } from "$lib/media-type-colors";
+import { getMediaTypeColor, mediaTypeLabel } from "#lib/media-type-colors.ts";
 
 type Props = {
 	mediaType: string;

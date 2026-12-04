@@ -1,5 +1,5 @@
 import { and, asc, count, eq, inArray } from "drizzle-orm";
-import type { CommentPolicy } from "$lib/comment-policy";
+import type { CommentPolicy } from "#lib/comment-policy.ts";
 import { db } from "./db";
 import { logComments, logs, users } from "./db/schema";
 import { getFollowStatus } from "./follows";

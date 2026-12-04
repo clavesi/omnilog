@@ -1,10 +1,10 @@
 import { fail, redirect } from "@sveltejs/kit";
 import { eq } from "drizzle-orm";
-import { isCommentPolicy } from "$lib/comment-policy";
-import { auth, requireUser } from "$lib/server/auth";
-import { getDefaultCommentPolicy } from "$lib/server/comments";
-import { db } from "$lib/server/db";
-import { users } from "$lib/server/db/schema";
+import { isCommentPolicy } from "#lib/comment-policy.ts";
+import { auth, requireUser } from "#lib/server/auth.ts";
+import { getDefaultCommentPolicy } from "#lib/server/comments.ts";
+import { db } from "#lib/server/db/index.ts";
+import { users } from "#lib/server/db/schema.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

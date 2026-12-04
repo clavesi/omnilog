@@ -1,7 +1,7 @@
 <script lang="ts">
+import OAuthButtons from "#lib/components/OAuthButtons.svelte";
+import { INPUT_CLASS } from "#lib/form-styles.ts";
 import { enhance } from "$app/forms";
-import OAuthButtons from "$lib/components/OAuthButtons.svelte";
-import { INPUT_CLASS } from "$lib/form-styles";
 import type { ActionData, PageData } from "./$types";
 
 let { form, data }: { form: ActionData; data: PageData } = $props();

@@ -1,5 +1,5 @@
 import { and, count, eq, inArray } from "drizzle-orm";
-import { isValidReaction } from "$lib/reactions";
+import { isValidReaction } from "#lib/reactions.ts";
 import { db } from "./db";
 import { logReactions, logs } from "./db/schema";
 

@@ -2,7 +2,7 @@
 Read-only version of StarRating - no buttons, no hover, just renders a value.
 -->
 <script lang="ts">
-import { STAR_PATH } from "$lib/star-path";
+import { STAR_PATH } from "#lib/star-path.ts";
 
 type Props = {
 	value: number | null; // 1-10 scale

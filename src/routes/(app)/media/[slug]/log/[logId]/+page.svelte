@@ -1,11 +1,11 @@
 <script lang="ts">
+import { MAX_COMMENT_LENGTH_CLIENT } from "#lib/comment-limits.ts";
+import { COMMENT_POLICY_OPTIONS } from "#lib/comment-policy.ts";
+import CommentThread from "#lib/components/CommentThread.svelte";
+import LogCard from "#lib/components/LogCard.svelte";
+import MediaBreadcrumb from "#lib/components/MediaBreadcrumb.svelte";
+import ReactionBar from "#lib/components/ReactionBar.svelte";
 import { enhance } from "$app/forms";
-import { MAX_COMMENT_LENGTH_CLIENT } from "$lib/comment-limits";
-import { COMMENT_POLICY_OPTIONS } from "$lib/comment-policy";
-import CommentThread from "$lib/components/CommentThread.svelte";
-import LogCard from "$lib/components/LogCard.svelte";
-import MediaBreadcrumb from "$lib/components/MediaBreadcrumb.svelte";
-import ReactionBar from "$lib/components/ReactionBar.svelte";
 
 let { data } = $props();
 </script>

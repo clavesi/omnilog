@@ -1,5 +1,5 @@
-import { requireUser } from "$lib/server/auth";
-import { getPersonalizedFeedPage } from "$lib/server/feed";
+import { requireUser } from "#lib/server/auth.ts";
+import { getPersonalizedFeedPage } from "#lib/server/feed.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

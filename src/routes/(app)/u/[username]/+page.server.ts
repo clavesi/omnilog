@@ -1,15 +1,15 @@
 import { fail } from "@sveltejs/kit";
 import { and, eq } from "drizzle-orm";
-import { requireUser } from "$lib/server/auth";
-import { db } from "$lib/server/db";
-import { logs, users } from "$lib/server/db/schema";
-import { getShowcaseForUser } from "$lib/server/favorites";
-import { follow, unfollow } from "$lib/server/follows";
-import { getListsForUser } from "$lib/server/lists";
-import { queryLogsWithMedia } from "$lib/server/logs";
-import { countTrackedItems } from "$lib/server/media-status";
-import { getProfileContext } from "$lib/server/profile";
-import { countUserTags } from "$lib/server/tags";
+import { requireUser } from "#lib/server/auth.ts";
+import { db } from "#lib/server/db/index.ts";
+import { logs, users } from "#lib/server/db/schema.ts";
+import { getShowcaseForUser } from "#lib/server/favorites.ts";
+import { follow, unfollow } from "#lib/server/follows.ts";
+import { getListsForUser } from "#lib/server/lists.ts";
+import { queryLogsWithMedia } from "#lib/server/logs.ts";
+import { countTrackedItems } from "#lib/server/media-status.ts";
+import { getProfileContext } from "#lib/server/profile.ts";
+import { countUserTags } from "#lib/server/tags.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

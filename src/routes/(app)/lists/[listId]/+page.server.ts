@@ -6,7 +6,7 @@ import {
 	removeItemFromList,
 	requireListOwner,
 	updateListMeta,
-} from "$lib/server/lists";
+} from "#lib/server/lists.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

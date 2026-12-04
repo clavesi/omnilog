@@ -1,6 +1,6 @@
-import { igdbImage } from "$lib/media-images";
-import { importGameAddOns } from "$lib/server/igdb";
-import { getUserLogIdsForParts, requireExternalId, requireItemBySlugOfType } from "$lib/server/log-routes";
+import { igdbImage } from "#lib/media-images.ts";
+import { importGameAddOns } from "#lib/server/igdb.ts";
+import { getUserLogIdsForParts, requireExternalId, requireItemBySlugOfType } from "#lib/server/log-routes.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

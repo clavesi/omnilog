@@ -1,6 +1,6 @@
 import { redirect } from "@sveltejs/kit";
-import { getFollowers } from "$lib/server/follows";
-import { getProfileContext } from "$lib/server/profile";
+import { getFollowers } from "#lib/server/follows.ts";
+import { getProfileContext } from "#lib/server/profile.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

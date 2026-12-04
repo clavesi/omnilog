@@ -1,5 +1,5 @@
 import { and, asc, count, desc, eq, inArray, sql } from "drizzle-orm";
-import { parseTagList, tagSlug } from "$lib/tags";
+import { parseTagList, tagSlug } from "#lib/tags.ts";
 import { db } from "./db";
 import { logs, logTags, tags } from "./db/schema";
 

@@ -1,6 +1,6 @@
 import { and, eq } from "drizzle-orm";
-import { db } from "$lib/server/db";
-import { type externalSourceEnum, genres, mediaExternalIds, mediaGenres } from "$lib/server/db/schema";
+import { db } from "#lib/server/db/index.ts";
+import { type externalSourceEnum, genres, mediaExternalIds, mediaGenres } from "#lib/server/db/schema.ts";
 
 type DbTransaction = Parameters<Parameters<typeof db.transaction>[0]>[0];
 

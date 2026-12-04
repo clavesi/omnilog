@@ -1,6 +1,6 @@
 import { fail, redirect } from "@sveltejs/kit";
-import { auth } from "$lib/server/auth";
-import { safeRelativePath } from "$lib/server/safe-path";
+import { auth } from "#lib/server/auth.ts";
+import { safeRelativePath } from "#lib/server/safe-path.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = (event) => {

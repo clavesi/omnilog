@@ -1,8 +1,8 @@
 import { fail } from "@sveltejs/kit";
 import { desc, eq } from "drizzle-orm";
-import { requireAdmin, requireOwner } from "$lib/server/auth";
-import { db } from "$lib/server/db";
-import { users } from "$lib/server/db/schema";
+import { requireAdmin, requireOwner } from "#lib/server/auth.ts";
+import { db } from "#lib/server/db/index.ts";
+import { users } from "#lib/server/db/schema.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

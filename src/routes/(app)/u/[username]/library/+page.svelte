@@ -1,6 +1,6 @@
 <script lang="ts">
-import MediaGrid from "$lib/components/MediaGrid.svelte";
-import { formatProgress, MEDIA_STATUS_OPTIONS } from "$lib/media-status";
+import MediaGrid from "#lib/components/MediaGrid.svelte";
+import { formatProgress, MEDIA_STATUS_OPTIONS } from "#lib/media-status.ts";
 
 let { data } = $props();
 

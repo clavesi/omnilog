@@ -1,7 +1,7 @@
 <script lang="ts">
+import Checkbox from "#lib/components/Checkbox.svelte";
+import MediaTypeMark from "#lib/components/MediaTypeMark.svelte";
 import { enhance } from "$app/forms";
-import Checkbox from "$lib/components/Checkbox.svelte";
-import MediaTypeMark from "$lib/components/MediaTypeMark.svelte";
 
 let { data, form } = $props();
 

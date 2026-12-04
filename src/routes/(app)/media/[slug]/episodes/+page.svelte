@@ -1,9 +1,9 @@
 <script lang="ts">
 import { Select } from "bits-ui";
+import Checkbox from "#lib/components/Checkbox.svelte";
+import ConfirmDialog from "#lib/components/ConfirmDialog.svelte";
+import MediaBreadcrumb from "#lib/components/MediaBreadcrumb.svelte";
 import { enhance } from "$app/forms";
-import Checkbox from "$lib/components/Checkbox.svelte";
-import ConfirmDialog from "$lib/components/ConfirmDialog.svelte";
-import MediaBreadcrumb from "$lib/components/MediaBreadcrumb.svelte";
 
 let { data, form } = $props();
 

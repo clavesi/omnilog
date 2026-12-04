@@ -4,7 +4,6 @@ import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { username } from "better-auth/plugins";
 import { sveltekitCookies } from "better-auth/svelte-kit";
-import { getRequestEvent } from "$app/server";
 import {
 	BETTER_AUTH_SECRET,
 	BETTER_AUTH_URL,
@@ -12,7 +11,8 @@ import {
 	GITHUB_CLIENT_SECRET,
 	GOOGLE_CLIENT_ID,
 	GOOGLE_CLIENT_SECRET,
-} from "$env/static/private";
+} from "$app/env/private";
+import { getRequestEvent } from "$app/server";
 import { db } from "./db";
 import { account, session, users, verification } from "./db/schema";
 import { sendPasswordResetEmail, sendVerificationEmail } from "./resend";

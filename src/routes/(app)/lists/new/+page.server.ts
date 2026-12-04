@@ -1,6 +1,6 @@
 import { fail, redirect } from "@sveltejs/kit";
-import { requireUser } from "$lib/server/auth";
-import { createList } from "$lib/server/lists";
+import { requireUser } from "#lib/server/auth.ts";
+import { createList } from "#lib/server/lists.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = (event) => {

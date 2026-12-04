@@ -1,6 +1,6 @@
 import { error, redirect } from "@sveltejs/kit";
-import { auth } from "$lib/server/auth";
-import { safeRelativePath } from "$lib/server/safe-path";
+import { auth } from "#lib/server/auth.ts";
+import { safeRelativePath } from "#lib/server/safe-path.ts";
 import type { RequestHandler } from "./$types";
 
 const VALID_PROVIDERS = new Set(["github", "google"]);

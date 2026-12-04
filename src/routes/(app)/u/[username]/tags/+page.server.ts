@@ -1,6 +1,6 @@
 import { redirect } from "@sveltejs/kit";
-import { getProfileContext } from "$lib/server/profile";
-import { getUserTags } from "$lib/server/tags";
+import { getProfileContext } from "#lib/server/profile.ts";
+import { getUserTags } from "#lib/server/tags.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

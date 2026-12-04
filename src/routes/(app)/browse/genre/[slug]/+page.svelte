@@ -1,7 +1,7 @@
 <script lang="ts">
-import BrowseFilterBar from "$lib/components/BrowseFilterBar.svelte";
-import MediaGrid from "$lib/components/MediaGrid.svelte";
-import Pagination from "$lib/components/Pagination.svelte";
+import BrowseFilterBar from "#lib/components/BrowseFilterBar.svelte";
+import MediaGrid from "#lib/components/MediaGrid.svelte";
+import Pagination from "#lib/components/Pagination.svelte";
 
 let { data } = $props();
 

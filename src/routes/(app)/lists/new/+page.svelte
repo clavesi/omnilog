@@ -1,6 +1,6 @@
 <script lang="ts">
+import Checkbox from "#lib/components/Checkbox.svelte";
 import { enhance } from "$app/forms";
-import Checkbox from "$lib/components/Checkbox.svelte";
 
 let { form } = $props();
 

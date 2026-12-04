@@ -1,6 +1,6 @@
 import { error } from "@sveltejs/kit";
-import { BROWSE_PAGE_SIZE, getMediaByDecade } from "$lib/server/browse";
-import { mediaTypeEnum } from "$lib/server/db/schema";
+import { BROWSE_PAGE_SIZE, getMediaByDecade } from "#lib/server/browse.ts";
+import { mediaTypeEnum } from "#lib/server/db/schema.ts";
 import type { PageServerLoad } from "./$types";
 
 const VALID_MEDIA_TYPES = new Set<string>(mediaTypeEnum.enumValues);

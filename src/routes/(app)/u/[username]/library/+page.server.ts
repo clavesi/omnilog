@@ -1,7 +1,7 @@
 import { redirect } from "@sveltejs/kit";
-import { isMediaStatus, type MediaStatus } from "$lib/media-status";
-import { getStatusCounts, getStatusList } from "$lib/server/media-status";
-import { getProfileContext } from "$lib/server/profile";
+import { isMediaStatus, type MediaStatus } from "#lib/media-status.ts";
+import { getStatusCounts, getStatusList } from "#lib/server/media-status.ts";
+import { getProfileContext } from "#lib/server/profile.ts";
 import type { PageServerLoad } from "./$types";
 
 const DEFAULT_STATUS: MediaStatus = "in_progress";

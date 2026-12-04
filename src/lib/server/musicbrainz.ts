@@ -14,10 +14,10 @@
  */
 
 import { eq } from "drizzle-orm";
-import { db } from "$lib/server/db";
-import { type MusicMetadata, mediaExternalIds, mediaItems, mediaMetadata } from "$lib/server/db/schema";
-import { buildSlug, findExistingMediaId, linkGenres } from "$lib/server/media-import";
-import { createPart, findFlatParts } from "$lib/server/parts";
+import { db } from "#lib/server/db/index.ts";
+import { type MusicMetadata, mediaExternalIds, mediaItems, mediaMetadata } from "#lib/server/db/schema.ts";
+import { buildSlug, findExistingMediaId, linkGenres } from "#lib/server/media-import.ts";
+import { createPart, findFlatParts } from "#lib/server/parts.ts";
 import { abortableDelay, createThrottle } from "./rate-limit";
 
 const MB_BASE = "https://musicbrainz.org/ws/2";
@@ -103,7 +103,7 @@ type MbCoverArtResponse = {
 // Public: search hit type
 // ============================================================================
 
-import type { MusicBrainzSearchHit, MusicPrimaryType } from "$lib/types/search";
+import type { MusicBrainzSearchHit, MusicPrimaryType } from "#lib/types/search.ts";
 
 // ============================================================================
 // Public: search

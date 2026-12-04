@@ -1,12 +1,12 @@
 <script lang="ts">
 import { ArrowRight, Bookmark, Check, Star } from "@lucide/svelte";
 import { Popover, Tooltip } from "bits-ui";
+import LogCard from "#lib/components/LogCard.svelte";
+import MediaTypeMark from "#lib/components/MediaTypeMark.svelte";
+import StatusControl from "#lib/components/StatusControl.svelte";
+import { getMediaTypeColor, mediaTypeLabel } from "#lib/media-type-colors.ts";
+import { isMetadataType } from "#lib/media-types.ts";
 import { enhance } from "$app/forms";
-import LogCard from "$lib/components/LogCard.svelte";
-import MediaTypeMark from "$lib/components/MediaTypeMark.svelte";
-import StatusControl from "$lib/components/StatusControl.svelte";
-import { getMediaTypeColor, mediaTypeLabel } from "$lib/media-type-colors";
-import { isMetadataType } from "$lib/media-types";
 
 let { data } = $props();
 

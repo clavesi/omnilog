@@ -1,13 +1,13 @@
 import { error, fail } from "@sveltejs/kit";
 import { eq } from "drizzle-orm";
-import { isMediaStatus } from "$lib/media-status";
-import { requireUser } from "$lib/server/auth";
-import { db } from "$lib/server/db";
-import { genres, mediaGenres, mediaItems, mediaMetadata } from "$lib/server/db/schema";
-import { getFavoriteForType, removeFavorite, setFavorite } from "$lib/server/favorites";
-import { addItemToList, createList, getUserListsWithMembership, removeItemFromList } from "$lib/server/lists";
-import { getLogsForMediaItem } from "$lib/server/logs";
-import { clearStatus, getStatus, setStatus } from "$lib/server/media-status";
+import { isMediaStatus } from "#lib/media-status.ts";
+import { requireUser } from "#lib/server/auth.ts";
+import { db } from "#lib/server/db/index.ts";
+import { genres, mediaGenres, mediaItems, mediaMetadata } from "#lib/server/db/schema.ts";
+import { getFavoriteForType, removeFavorite, setFavorite } from "#lib/server/favorites.ts";
+import { addItemToList, createList, getUserListsWithMembership, removeItemFromList } from "#lib/server/lists.ts";
+import { getLogsForMediaItem } from "#lib/server/logs.ts";
+import { clearStatus, getStatus, setStatus } from "#lib/server/media-status.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

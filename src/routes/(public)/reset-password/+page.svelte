@@ -1,6 +1,6 @@
 <script lang="ts">
+import { INPUT_CLASS } from "#lib/form-styles.ts";
 import { enhance } from "$app/forms";
-import { INPUT_CLASS } from "$lib/form-styles";
 
 let { data, form } = $props();
 

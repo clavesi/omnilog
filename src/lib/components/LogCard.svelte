@@ -1,9 +1,9 @@
 <script lang="ts">
 import { fade } from "svelte/transition";
-import { getMediaTypeColor } from "$lib/media-type-colors";
-import { formatPartLabel } from "$lib/part-label";
-import type { LogCardData } from "$lib/types/log";
-import { formatWatchLabel } from "$lib/watch-label";
+import { getMediaTypeColor } from "#lib/media-type-colors.ts";
+import { formatPartLabel } from "#lib/part-label.ts";
+import type { LogCardData } from "#lib/types/log.ts";
+import { formatWatchLabel } from "#lib/watch-label.ts";
 import ConfirmDialog from "./ConfirmDialog.svelte";
 import MediaTypeMark from "./MediaTypeMark.svelte";
 import StaticStars from "./StaticStars.svelte";

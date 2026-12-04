@@ -1,7 +1,7 @@
 /**
  * The allowed reaction set.
  *
- * Kept in $lib (not $lib/server) because both the picker and the write-path
+ * Kept in #lib (not #lib/server) because both the picker and the write-path
  * validation need it, and they must agree. Stored in the database as plain
  * text rather than an enum so this list can change without a migration —
  * removing one leaves existing rows intact but unrenderable in the picker,

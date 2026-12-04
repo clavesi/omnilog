@@ -1,5 +1,5 @@
 <script lang="ts">
-import MediaBreadcrumb from "$lib/components/MediaBreadcrumb.svelte";
+import MediaBreadcrumb from "#lib/components/MediaBreadcrumb.svelte";
 
 let { data } = $props();
 </script>

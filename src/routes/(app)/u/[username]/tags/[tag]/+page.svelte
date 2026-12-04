@@ -1,5 +1,5 @@
 <script lang="ts">
-import LogCard from "$lib/components/LogCard.svelte";
+import LogCard from "#lib/components/LogCard.svelte";
 
 let { data } = $props();
 

@@ -1,7 +1,7 @@
 /**
  * Media status values, labels, and per-type progress units.
  *
- * In $lib rather than $lib/server because the media page control, the log
+ * In #lib rather than #lib/server because the media page control, the log
  * form prompt, and the library route all render these while the server
  * validates against the same list.
  */

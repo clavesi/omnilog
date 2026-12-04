@@ -558,7 +558,7 @@ export const logComments = pgTable(
  * emoji replaces the existing reaction rather than adding a second.
  *
  * The emoji is stored as text rather than an enum — the allowed set lives in
- * $lib/reactions and is validated on write. Changing that set shouldn't
+ * #lib/reactions and is validated on write. Changing that set shouldn't
  * require a migration.
  */
 export const logReactions = pgTable(

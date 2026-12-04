@@ -1,15 +1,15 @@
 import { fail, redirect } from "@sveltejs/kit";
 import { eq } from "drizzle-orm";
-import { requireUser } from "$lib/server/auth";
-import { getDefaultCommentPolicy } from "$lib/server/comments";
-import { db } from "$lib/server/db";
-import { logs, mediaItems } from "$lib/server/db/schema";
-import { parseLogFormData } from "$lib/server/log-form";
-import { requireItemBySlug } from "$lib/server/log-routes";
-import { countUserLogsForItem } from "$lib/server/logs";
-import { recomputeAggregate } from "$lib/server/media-aggregate";
-import { getStatus, markCompleted as markItemCompleted } from "$lib/server/media-status";
-import { getTagSuggestions, setLogTags } from "$lib/server/tags";
+import { requireUser } from "#lib/server/auth.ts";
+import { getDefaultCommentPolicy } from "#lib/server/comments.ts";
+import { db } from "#lib/server/db/index.ts";
+import { logs, mediaItems } from "#lib/server/db/schema.ts";
+import { parseLogFormData } from "#lib/server/log-form.ts";
+import { requireItemBySlug } from "#lib/server/log-routes.ts";
+import { countUserLogsForItem } from "#lib/server/logs.ts";
+import { recomputeAggregate } from "#lib/server/media-aggregate.ts";
+import { getStatus, markCompleted as markItemCompleted } from "#lib/server/media-status.ts";
+import { getTagSuggestions, setLogTags } from "#lib/server/tags.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

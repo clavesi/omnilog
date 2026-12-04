@@ -3,7 +3,7 @@
  * Keeps the four route handlers in sync on rating, date, and review rules.
  */
 
-import { type CommentPolicy, isCommentPolicy } from "$lib/comment-policy";
+import { type CommentPolicy, isCommentPolicy } from "#lib/comment-policy.ts";
 
 export type LogFormFields = {
 	rating: number | null;

@@ -1,7 +1,7 @@
 <script lang="ts">
+import { COMMENT_POLICY_OPTIONS } from "#lib/comment-policy.ts";
+import Checkbox from "#lib/components/Checkbox.svelte";
 import { enhance } from "$app/forms";
-import { COMMENT_POLICY_OPTIONS } from "$lib/comment-policy";
-import Checkbox from "$lib/components/Checkbox.svelte";
 
 let { data, form } = $props();
 

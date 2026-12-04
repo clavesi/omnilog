@@ -9,17 +9,17 @@
  */
 
 import { and, eq } from "drizzle-orm";
-import { db } from "$lib/server/db";
+import { db } from "#lib/server/db/index.ts";
 import {
 	type AnimeMetadata,
 	type MangaMetadata,
 	mediaExternalIds,
 	mediaItems,
 	mediaMetadata,
-} from "$lib/server/db/schema";
-import { findPossibleDuplicate, PossibleDuplicateError } from "$lib/server/dedupe";
-import { buildSlug, findExistingMediaId, linkGenres } from "$lib/server/media-import";
-import { createPart, findFlatParts } from "$lib/server/parts";
+} from "#lib/server/db/schema.ts";
+import { findPossibleDuplicate, PossibleDuplicateError } from "#lib/server/dedupe.ts";
+import { buildSlug, findExistingMediaId, linkGenres } from "#lib/server/media-import.ts";
+import { createPart, findFlatParts } from "#lib/server/parts.ts";
 import { abortableDelay, createThrottle } from "./rate-limit";
 import { readUpstreamMessage, UpstreamApiError } from "./upstream-error";
 
@@ -157,7 +157,7 @@ type TenraiMangaFullRaw = {
 // Public: search hit type
 // ============================================================================
 
-import type { TenraiSearchHit } from "$lib/types/search";
+import type { TenraiSearchHit } from "#lib/types/search.ts";
 
 // ============================================================================
 // Public: search

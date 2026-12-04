@@ -1,5 +1,5 @@
 import { json } from "@sveltejs/kit";
-import { getFeedPage, getPersonalizedFeedPage } from "$lib/server/feed";
+import { getFeedPage, getPersonalizedFeedPage } from "#lib/server/feed.ts";
 import type { RequestHandler } from "./$types";
 
 export const GET: RequestHandler = async ({ url, locals }) => {

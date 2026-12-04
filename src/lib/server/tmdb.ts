@@ -1,16 +1,16 @@
-import { TMDB_API_KEY } from "$env/static/private";
-import { tmdbImage } from "$lib/media-images";
-import { db } from "$lib/server/db";
+import { tmdbImage } from "#lib/media-images.ts";
+import { db } from "#lib/server/db/index.ts";
 import {
 	type MovieMetadata,
 	mediaExternalIds,
 	mediaItems,
 	mediaMetadata,
 	type TvMetadata,
-} from "$lib/server/db/schema";
-import { findPossibleDuplicate, PossibleDuplicateError } from "$lib/server/dedupe";
-import { buildSlug, findExistingMediaId, linkGenres } from "$lib/server/media-import";
-import { createPart, findChildParts, findPart } from "$lib/server/parts";
+} from "#lib/server/db/schema.ts";
+import { findPossibleDuplicate, PossibleDuplicateError } from "#lib/server/dedupe.ts";
+import { buildSlug, findExistingMediaId, linkGenres } from "#lib/server/media-import.ts";
+import { createPart, findChildParts, findPart } from "#lib/server/parts.ts";
+import { TMDB_API_KEY } from "$app/env/private";
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
 if (!TMDB_API_KEY) throw new Error("TMDB_API_KEY is not set");
@@ -19,7 +19,7 @@ if (!TMDB_API_KEY) throw new Error("TMDB_API_KEY is not set");
 // TYPES — only what we use from TMDB, not their full schema
 // ============================================================================
 
-import type { TmdbSearchHit } from "$lib/types/search";
+import type { TmdbSearchHit } from "#lib/types/search.ts";
 
 type TmdbMovieSearchResult = {
 	id: number;

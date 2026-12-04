@@ -1,6 +1,6 @@
 import { error } from "@sveltejs/kit";
-import { getUserLogIdsForParts, requireExternalId, requireItemBySlugOfType } from "$lib/server/log-routes";
-import { importSeasonEpisodes } from "$lib/server/tmdb";
+import { getUserLogIdsForParts, requireExternalId, requireItemBySlugOfType } from "#lib/server/log-routes.ts";
+import { importSeasonEpisodes } from "#lib/server/tmdb.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

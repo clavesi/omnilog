@@ -3,6 +3,10 @@
 	"private": true,
 	"version": "0.0.1",
 	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.ts",
+		"#lib/*": "./src/lib/*"
+	},
 	"engines": {
 		"node": "24.x"
 	},
@@ -27,29 +31,29 @@
 		"b:all": "biome check --write"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.5.2",
-		"@sveltejs/adapter-vercel": "^6.3.5",
-		"@sveltejs/kit": "^3.1.1",
-		"@sveltejs/vite-plugin-svelte": "^7.2.0",
+		"@biomejs/biome": "2.6.10",
+		"@sveltejs/adapter-vercel": "^7.0.5",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/forms": "^0.5.11",
 		"@tailwindcss/typography": "^0.5.20",
-		"@tailwindcss/vite": "^4.3.3",
+		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^24.13.3",
-		"dotenv": "^17.4.2",
-		"drizzle-kit": "^0.31.10",
-		"svelte": "^5.56.8",
-		"svelte-check": "^4.7.4",
-		"tailwindcss": "^4.3.3",
+		"dotenv": "^18.0.10",
+		"drizzle-kit": "^0.31.11",
+		"svelte": "^5.60.0",
+		"svelte-check": "^4.7.9",
+		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"vite": "^8.2.4"
+		"vite": "^8.4.1"
 	},
 	"dependencies": {
-		"@lucide/svelte": "^1.28.0",
-		"@node-rs/argon2": "^2.0.2",
-		"better-auth": "^1.7.7",
-		"bits-ui": "^2.18.1",
-		"drizzle-orm": "^0.45.2",
-		"postgres": "^3.4.9",
-		"resend": "^6.18.1"
+		"@lucide/svelte": "^1.87.0",
+		"@node-rs/argon2": "^2.2.2",
+		"better-auth": "^1.7.29",
+		"bits-ui": "^2.22.0",
+		"drizzle-orm": "^0.45.4",
+		"postgres": "^4.2.0",
+		"resend": "^6.41.0"
 	}
 }

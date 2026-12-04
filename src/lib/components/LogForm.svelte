@@ -3,10 +3,11 @@
  * Shared log create/edit form. Pages supply a header; this component owns
  * field state and POST handling. Pass `initial` for edit mode (pre-filled values).
  */
+
+import { COMMENT_POLICY_OPTIONS, type CommentPolicy } from "#lib/comment-policy.ts";
+import { INPUT_CLASS } from "#lib/form-styles.ts";
+import type { LogFormInitial } from "#lib/types/log.ts";
 import { enhance } from "$app/forms";
-import { COMMENT_POLICY_OPTIONS, type CommentPolicy } from "$lib/comment-policy";
-import { INPUT_CLASS } from "$lib/form-styles";
-import type { LogFormInitial } from "$lib/types/log";
 import Checkbox from "./Checkbox.svelte";
 import StarRating from "./StarRating.svelte";
 import TagInput from "./TagInput.svelte";

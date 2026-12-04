@@ -1,9 +1,9 @@
 import { error, redirect } from "@sveltejs/kit";
 import { inArray } from "drizzle-orm";
-import { logs } from "$lib/server/db/schema";
-import { queryLogsWithMedia } from "$lib/server/logs";
-import { getProfileContext } from "$lib/server/profile";
-import { getTagBySlug, getUserLogIdsByTag } from "$lib/server/tags";
+import { logs } from "#lib/server/db/schema.ts";
+import { queryLogsWithMedia } from "#lib/server/logs.ts";
+import { getProfileContext } from "#lib/server/profile.ts";
+import { getTagBySlug, getUserLogIdsByTag } from "#lib/server/tags.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

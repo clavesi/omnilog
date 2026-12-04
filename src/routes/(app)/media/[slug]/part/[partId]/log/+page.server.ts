@@ -1,14 +1,14 @@
 import { fail, redirect } from "@sveltejs/kit";
-import { requireUser } from "$lib/server/auth";
-import { getDefaultCommentPolicy } from "$lib/server/comments";
-import { db } from "$lib/server/db";
-import { logs } from "$lib/server/db/schema";
-import { parseLogFormData } from "$lib/server/log-form";
-import { requirePartForItem, requirePartForItemAction } from "$lib/server/log-routes";
-import { countUserLogsForPart } from "$lib/server/logs";
-import { recomputePartAggregate } from "$lib/server/media-aggregate";
-import { safeRelativePath } from "$lib/server/safe-path";
-import { getTagSuggestions, setLogTags } from "$lib/server/tags";
+import { requireUser } from "#lib/server/auth.ts";
+import { getDefaultCommentPolicy } from "#lib/server/comments.ts";
+import { db } from "#lib/server/db/index.ts";
+import { logs } from "#lib/server/db/schema.ts";
+import { parseLogFormData } from "#lib/server/log-form.ts";
+import { requirePartForItem, requirePartForItemAction } from "#lib/server/log-routes.ts";
+import { countUserLogsForPart } from "#lib/server/logs.ts";
+import { recomputePartAggregate } from "#lib/server/media-aggregate.ts";
+import { safeRelativePath } from "#lib/server/safe-path.ts";
+import { getTagSuggestions, setLogTags } from "#lib/server/tags.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

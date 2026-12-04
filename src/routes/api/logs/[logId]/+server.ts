@@ -1,8 +1,8 @@
 import { error, json } from "@sveltejs/kit";
 import { and, eq } from "drizzle-orm";
-import { db } from "$lib/server/db";
-import { logs } from "$lib/server/db/schema";
-import { recomputeAggregate, recomputePartAggregate } from "$lib/server/media-aggregate";
+import { db } from "#lib/server/db/index.ts";
+import { logs } from "#lib/server/db/schema.ts";
+import { recomputeAggregate, recomputePartAggregate } from "#lib/server/media-aggregate.ts";
 import type { RequestHandler } from "./$types";
 
 export const DELETE: RequestHandler = async ({ params, locals }) => {

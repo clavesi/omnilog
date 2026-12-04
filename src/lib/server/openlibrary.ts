@@ -12,10 +12,10 @@
  * Tracked as a possible future enhancement rather than built now.
  */
 
-import { openLibraryImage } from "$lib/media-images";
-import { db } from "$lib/server/db";
-import { type BookMetadata, mediaExternalIds, mediaItems, mediaMetadata } from "$lib/server/db/schema";
-import { buildSlug, findExistingMediaId } from "$lib/server/media-import";
+import { openLibraryImage } from "#lib/media-images.ts";
+import { db } from "#lib/server/db/index.ts";
+import { type BookMetadata, mediaExternalIds, mediaItems, mediaMetadata } from "#lib/server/db/schema.ts";
+import { buildSlug, findExistingMediaId } from "#lib/server/media-import.ts";
 
 const OL_BASE = "https://openlibrary.org";
 
@@ -55,7 +55,7 @@ type OlEdition = {
 // Public: search hit type
 // ============================================================================
 
-import type { OpenLibrarySearchHit } from "$lib/types/search";
+import type { OpenLibrarySearchHit } from "#lib/types/search.ts";
 
 // ============================================================================
 // Public: search

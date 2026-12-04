@@ -1,5 +1,5 @@
 import { redirect } from "@sveltejs/kit";
-import { getUnreadCount } from "$lib/server/notifications";
+import { getUnreadCount } from "#lib/server/notifications.ts";
 import type { LayoutServerLoad } from "./$types";
 
 export const load: LayoutServerLoad = async (event) => {

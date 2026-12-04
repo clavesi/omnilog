@@ -1,9 +1,9 @@
 <script lang="ts">
+import LogCard from "#lib/components/LogCard.svelte";
+import MediaTypeMark from "#lib/components/MediaTypeMark.svelte";
+import { getMediaTypeColor, mediaTypeLabel } from "#lib/media-type-colors.ts";
+import { SHOWCASE_TYPE_ORDER } from "#lib/media-types.ts";
 import { enhance } from "$app/forms";
-import LogCard from "$lib/components/LogCard.svelte";
-import MediaTypeMark from "$lib/components/MediaTypeMark.svelte";
-import { getMediaTypeColor, mediaTypeLabel } from "$lib/media-type-colors";
-import { SHOWCASE_TYPE_ORDER } from "$lib/media-types";
 
 let { data } = $props();
 

@@ -1,6 +1,6 @@
 <script lang="ts">
+import { MEDIA_STATUS_OPTIONS, type MediaStatus, progressUnit, supportsProgress } from "#lib/media-status.ts";
 import { enhance } from "$app/forms";
-import { MEDIA_STATUS_OPTIONS, type MediaStatus, progressUnit, supportsProgress } from "$lib/media-status";
 
 type Props = {
 	mediaType: string;

@@ -1,6 +1,6 @@
 /**
  * Search hit types and the SearchType union used by both the search API
- * route and the search page. Kept in $lib/types (not $lib/server) so the
+ * route and the search page. Kept in #lib/types (not #lib/server) so the
  * page can import them without crossing the server/client boundary.
  *
  * These carry only what the results list actually renders — nothing more.

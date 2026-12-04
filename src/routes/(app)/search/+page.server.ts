@@ -1,14 +1,14 @@
 import { fail, redirect } from "@sveltejs/kit";
 import { eq } from "drizzle-orm";
-import { requireUser } from "$lib/server/auth";
-import { db } from "$lib/server/db";
-import { mediaItems } from "$lib/server/db/schema";
-import { PossibleDuplicateError } from "$lib/server/dedupe";
-import { importGame } from "$lib/server/igdb";
-import { importAlbum } from "$lib/server/musicbrainz";
-import { importBook } from "$lib/server/openlibrary";
-import { importAnime, importManga } from "$lib/server/tenrai";
-import { importMovie, importTv } from "$lib/server/tmdb";
+import { requireUser } from "#lib/server/auth.ts";
+import { db } from "#lib/server/db/index.ts";
+import { mediaItems } from "#lib/server/db/schema.ts";
+import { PossibleDuplicateError } from "#lib/server/dedupe.ts";
+import { importGame } from "#lib/server/igdb.ts";
+import { importAlbum } from "#lib/server/musicbrainz.ts";
+import { importBook } from "#lib/server/openlibrary.ts";
+import { importAnime, importManga } from "#lib/server/tenrai.ts";
+import { importMovie, importTv } from "#lib/server/tmdb.ts";
 import type { Actions } from "./$types";
 
 export const actions: Actions = {

@@ -1,9 +1,9 @@
-import { TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET } from "$env/static/private";
-import { igdbImage } from "$lib/media-images";
-import { db } from "$lib/server/db";
-import { type GameMetadata, mediaExternalIds, mediaItems, mediaMetadata } from "$lib/server/db/schema";
-import { buildSlug, findExistingMediaId, linkGenres } from "$lib/server/media-import";
-import { createPart, findFlatPartsOfTypes } from "$lib/server/parts";
+import { igdbImage } from "#lib/media-images.ts";
+import { db } from "#lib/server/db/index.ts";
+import { type GameMetadata, mediaExternalIds, mediaItems, mediaMetadata } from "#lib/server/db/schema.ts";
+import { buildSlug, findExistingMediaId, linkGenres } from "#lib/server/media-import.ts";
+import { createPart, findFlatPartsOfTypes } from "#lib/server/parts.ts";
+import { TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET } from "$app/env/private";
 
 const TWITCH_TOKEN_URL = "https://id.twitch.tv/oauth2/token";
 const IGDB_BASE = "https://api.igdb.com/v4";
@@ -100,7 +100,7 @@ type IgdbAddOnRaw = {
 	cover?: { image_id: string };
 };
 
-import type { IgdbSearchHit } from "$lib/types/search";
+import type { IgdbSearchHit } from "#lib/types/search.ts";
 
 // ============================================================================
 // Public: search

@@ -1,8 +1,8 @@
 import { error } from "@sveltejs/kit";
 import { and, eq } from "drizzle-orm";
-import { db } from "$lib/server/db";
-import { mediaItems, mediaParts } from "$lib/server/db/schema";
-import { getLogsForPart } from "$lib/server/logs";
+import { db } from "#lib/server/db/index.ts";
+import { mediaItems, mediaParts } from "#lib/server/db/schema.ts";
+import { getLogsForPart } from "#lib/server/logs.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ params, locals }) => {

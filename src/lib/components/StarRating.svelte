@@ -1,5 +1,5 @@
 <script lang="ts">
-import { STAR_PATH } from "$lib/star-path";
+import { STAR_PATH } from "#lib/star-path.ts";
 
 type Props = {
 	value: number | null;

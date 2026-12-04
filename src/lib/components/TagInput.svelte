@@ -1,6 +1,6 @@
 <script lang="ts">
 import { X } from "@lucide/svelte";
-import { isValidTag, MAX_TAG_LENGTH, MAX_TAGS_PER_LOG, parseTagList, tagDisplayName, tagSlug } from "$lib/tags";
+import { isValidTag, MAX_TAG_LENGTH, MAX_TAGS_PER_LOG, parseTagList, tagDisplayName, tagSlug } from "#lib/tags.ts";
 
 type Props = {
 	/** Comma-separated starting value, as stored by the edit form. */

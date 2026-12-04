@@ -1,7 +1,7 @@
 /**
  * Tag parsing, normalization, and limits.
  *
- * In $lib rather than $lib/server because the tag input enforces the same
+ * In #lib rather than #lib/server because the tag input enforces the same
  * rules the server does — if they disagree, the form silently accepts things
  * that get dropped on save.
  */

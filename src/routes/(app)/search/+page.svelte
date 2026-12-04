@@ -1,9 +1,9 @@
 <script lang="ts">
+import MediaTypeMark from "#lib/components/MediaTypeMark.svelte";
+import { igdbImage, openLibraryImage, tmdbImage } from "#lib/media-images.ts";
+import { getMediaTypeColor, getSearchTypeColor, mediaTypeLabel } from "#lib/media-type-colors.ts";
+import { type MusicPrimaryType, type SearchHit, type SearchType, VALID_SEARCH_TYPES } from "#lib/types/search.ts";
 import { enhance } from "$app/forms";
-import MediaTypeMark from "$lib/components/MediaTypeMark.svelte";
-import { igdbImage, openLibraryImage, tmdbImage } from "$lib/media-images";
-import { getMediaTypeColor, getSearchTypeColor, mediaTypeLabel } from "$lib/media-type-colors";
-import { type MusicPrimaryType, type SearchHit, type SearchType, VALID_SEARCH_TYPES } from "$lib/types/search";
 
 type DuplicateInfo = { slug: string; title: string; mediaType: string; coverImageUrl: string | null };
 

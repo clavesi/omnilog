@@ -1,4 +1,4 @@
-import { getAllGenresWithCounts, getDecadesWithCounts } from "$lib/server/browse";
+import { getAllGenresWithCounts, getDecadesWithCounts } from "#lib/server/browse.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async () => {

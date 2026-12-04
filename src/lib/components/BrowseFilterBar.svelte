@@ -1,6 +1,6 @@
 <script lang="ts">
-import { mediaTypeLabel } from "$lib/media-type-colors";
-import { MEDIA_TYPES } from "$lib/media-types";
+import { mediaTypeLabel } from "#lib/media-type-colors.ts";
+import { MEDIA_TYPES } from "#lib/media-types.ts";
 
 type Props = {
 	activeType: string | null;

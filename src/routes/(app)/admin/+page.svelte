@@ -1,6 +1,6 @@
 <script lang="ts">
+import ConfirmDialog from "#lib/components/ConfirmDialog.svelte";
 import { enhance } from "$app/forms";
-import ConfirmDialog from "$lib/components/ConfirmDialog.svelte";
 
 let { data, form } = $props();
 

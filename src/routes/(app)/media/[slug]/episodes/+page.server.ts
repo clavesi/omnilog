@@ -1,11 +1,11 @@
 import { fail } from "@sveltejs/kit";
 import { and, eq } from "drizzle-orm";
-import { requireAdmin } from "$lib/server/auth";
-import { db } from "$lib/server/db";
-import { mediaItems, mediaParts } from "$lib/server/db/schema";
-import { getUserLogIdsForParts, requireItemBySlugOfType } from "$lib/server/log-routes";
-import { createPart, findFlatParts, type PartType } from "$lib/server/parts";
-import { importAnimeEpisodes } from "$lib/server/tenrai";
+import { requireAdmin } from "#lib/server/auth.ts";
+import { db } from "#lib/server/db/index.ts";
+import { mediaItems, mediaParts } from "#lib/server/db/schema.ts";
+import { getUserLogIdsForParts, requireItemBySlugOfType } from "#lib/server/log-routes.ts";
+import { createPart, findFlatParts, type PartType } from "#lib/server/parts.ts";
+import { importAnimeEpisodes } from "#lib/server/tenrai.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 type EpisodeDisplay = {

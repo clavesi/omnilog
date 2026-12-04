@@ -1,5 +1,5 @@
 import { and, count, desc, eq, sql } from "drizzle-orm";
-import type { MediaStatus } from "$lib/media-status";
+import type { MediaStatus } from "#lib/media-status.ts";
 import { db } from "./db";
 import { mediaItems, userMediaStatus } from "./db/schema";
 

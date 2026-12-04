@@ -1,7 +1,7 @@
 import { fail } from "@sveltejs/kit";
-import { requireUser } from "$lib/server/auth";
-import { acceptFollowRequest, rejectFollowRequest } from "$lib/server/follows";
-import { getNotifications, markNonActionableAsRead } from "$lib/server/notifications";
+import { requireUser } from "#lib/server/auth.ts";
+import { acceptFollowRequest, rejectFollowRequest } from "#lib/server/follows.ts";
+import { getNotifications, markNonActionableAsRead } from "#lib/server/notifications.ts";
 import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

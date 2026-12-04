@@ -1,6 +1,6 @@
 <script lang="ts">
-import MediaBreadcrumb from "$lib/components/MediaBreadcrumb.svelte";
-import PartRow from "$lib/components/PartRow.svelte";
+import MediaBreadcrumb from "#lib/components/MediaBreadcrumb.svelte";
+import PartRow from "#lib/components/PartRow.svelte";
 
 let { data } = $props();
 
