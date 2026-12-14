@@ -31,29 +31,29 @@
 		"b:all": "biome check --write"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"@sveltejs/adapter-vercel": "^7.0.5",
-		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/forms": "^0.5.11",
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.5",
-		"@types/node": "^24.13.3",
+		"@types/node": "^24.19.5",
 		"dotenv": "^18.0.10",
 		"drizzle-kit": "^0.31.11",
-		"svelte": "^5.60.0",
-		"svelte-check": "^4.7.9",
+		"svelte": "^5.61.0",
+		"svelte-check": "^4.8.0",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.1"
+		"vite": "^8.4.2"
 	},
 	"dependencies": {
-		"@lucide/svelte": "^1.87.0",
+		"@lucide/svelte": "^1.91.0",
 		"@node-rs/argon2": "^2.2.2",
-		"better-auth": "^1.7.29",
-		"bits-ui": "^2.22.0",
+		"better-auth": "^1.7.30",
+		"bits-ui": "^2.24.1",
 		"drizzle-orm": "^0.45.4",
-		"postgres": "^4.2.0",
-		"resend": "^6.41.0"
+		"postgres": "^4.3.0",
+		"resend": "^6.44.0"
 	}
 }
